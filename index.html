@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>🛒 Shopping Cart</h1>
+
+    <!-- N -->
+    <div id="cart">
+      <!-- N -->
+      <div class="cart-item" data-id="1" data-price="29.99">
+        <div class="img1"><img src="img/headphone.jpg" alt="" /></div>
+        <div class="item-info">
+          <button class="like-btn" title="Like ❤️">♡</button>
+          <span class="item-name">Wireless Headphones</span>
+        </div>
+        <div class="quantity-controls">
+          <button class="qty-btn minus">−</button>
+          <span class="quantity">1</span>
+          <button class="qty-btn plus">+</button>
+        </div>
+        <div class="item-price">$29.99</div>
+        <button class="delete-btn" title="Remove item">🗑️</button>
+      </div>
+      <!-- N -->
+
+      <!-- N -->
+      <div class="cart-item" data-id="3" data-price="45.00">
+        <div class="img3"><img src="img/watch.jpg" alt="" /></div>
+        <div class="item-info">
+          <button class="like-btn" title="Like ❤️">♡</button>
+          <span class="item-name">Smartwatch</span>
+        </div>
+        <div class="quantity-controls">
+          <button class="qty-btn minus">−</button>
+          <span class="quantity">1</span>
+          <button class="qty-btn plus">+</button>
+        </div>
+        <div class="item-price">$45.00</div>
+        <button class="delete-btn" title="Remove item">🗑️</button>
+      </div>
+      <!-- N -->
+    </div>
+
+    <!-- N -->
+    <div id="total-container">Total: $<span id="total-price">105.99</span></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
